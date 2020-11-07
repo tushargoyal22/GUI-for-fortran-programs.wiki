@@ -10,7 +10,8 @@ The implementation will be in Python 3, with Tkinter for the GUI.
 
 **Forward modelling**
 
-1. Open File Button: It will open the file dialog to open the file in the GUI for editing.
+1. Open Dat File Button: It will open the file dialog to open the file in the GUI for editing.
 2. Save File Button: It will save the opened file.
-3. Plot Button: This button will plot the concentration vs time graph for different distances with option to display one at a
+3. Run Button: To run the executables of the Fortran program.
+4. Plot Button: This button will plot the concentration vs time graph for different distances with option to display one at a
 time to all at a time.

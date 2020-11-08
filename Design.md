@@ -32,4 +32,4 @@ Such an example would be someone creating their own atmosphere of an exoplanet i
 
 
 ### References
-1. [Sample documentation by Prof. TAG](https://students.iitmandi.ac.in/moodle/mod/folder/view.php?id=26353)
+1. [Sample documentation by Timothy A. Gonsalves](https://students.iitmandi.ac.in/moodle/mod/folder/view.php?id=26353)

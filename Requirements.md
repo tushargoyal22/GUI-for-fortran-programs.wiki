@@ -10,4 +10,4 @@ To plot concentration vs time graph for different distances with the option to d
 3. in_3.dat file
 4. test.exe: To run executables of the Fortran program.
 
-**Note:** Input file formats are specified in [Input File Formats](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats).
+**Note:** Input file formats are specified in [Input Files Format](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats).

@@ -8,5 +8,5 @@ Here you can see the associated documentation.
 - [Installation Guide](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Installation-Guide)
 - [Design](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Design)
 - [Queries](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Queries)
-- [Input File Formats](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats)
+- [Input Files Format](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats)
 

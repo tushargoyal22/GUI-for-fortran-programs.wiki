@@ -11,9 +11,12 @@ The implementation will be in Python 3, with Tkinter for the GUI.
 4. [Matplotlib Library](https://matplotlib.org/)
 5. [Pillow Library](https://pillow.readthedocs.io/en/stable/)
 
+## System Requirements
+The program will run on Windows PC since the Fortran program executables are expected to be of .exe format.
+
 ## Design
 1. **Forward Modelling:** For forward modelling on in_1.dat, in_2.dat, and in_3.dat.
-2. **Parameter estimation:** 
+2. **Parameter estimation:**  _yet to be implemented_
 
 ## Forward modelling
 
@@ -30,6 +33,9 @@ Such an example would be someone creating their own atmosphere of an exoplanet i
 3. **Run Button:** To run the executables of the Fortran program.
 4. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time.
 
+**Ouput for Forward Modelling**
+
+The program will generate plot of time vs. data and display necessary insights. The displayed graph will have features such as custom scaling etc. for better user experience.
 
 ### References
 1. [Sample documentation by Timothy A. Gonsalves](https://students.iitmandi.ac.in/moodle/mod/folder/view.php?id=26353)

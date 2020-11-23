@@ -21,7 +21,9 @@ It also provide 3 buttons:
 
 1. **Save Button:** It will save the parameters values which are currently displayed in the table corresponding to each parameter.
 2. **Run Button:** To run the executables of the Fortran program.
-3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time.
+3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have choice to view graph for experimental data, simulated data and combined data, 
+
+![Sample Graph](https://user-images.githubusercontent.com/45865775/99954310-8ab7f780-2da8-11eb-89be-8382388bdec5.png)
 
 ## Parameter Estimation:
 
@@ -36,7 +38,11 @@ At the bottom of the screen there are 3 buttons:
 ![Screenshot from 2020-11-23 16-02-24](https://user-images.githubusercontent.com/45865775/99952244-568f0780-2da5-11eb-90d2-361173ec08be.png)
 
 1. **Save Button:** It will save the parameters values which are currently displayed in the table corresponding to each parameter.
-2. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time.
+2. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have choice to view graph for experimental data, simulated data and combined data, 
+
+![Sample Graph](https://user-images.githubusercontent.com/45865775/99954582-01ed8b80-2da9-11eb-8324-c19c772a0573.png)
+
+
 3. **Parameter Estimation Button:** This button will open a new window with 3 options Guess Window, K-L Information Statistics and Optimisation Results.
 
 ### Parameter Estimation Window:
@@ -45,7 +51,9 @@ At the bottom of the screen there are 3 buttons:
 
 There are 3 buttons in the parameter estimation window.
 
-1. **Guess Window Button:** Here the user can make guess about the parameters and save them for later use. Fields are not necessary and unfilled fields will have default value.
+1. **Guess Window Button:** Here the user can make guess about the parameters and save them for later use. 
+
+**NOTE:** Fields are not necessary and unfilled fields will have a default value in guess window.
 
 ![Guess Window](https://user-images.githubusercontent.com/45865775/99952913-6e1ac000-2da6-11eb-91e4-9a2bb28be3e5.png)
 

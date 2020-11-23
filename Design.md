@@ -15,7 +15,7 @@ The implementation will be in Python 3, with Tkinter for the GUI.
 The program will run on Windows PC since the Fortran program executables are expected to be of .exe format.
 
 ## Design
-1. **Forward Modelling:** For forward modelling on in_1.dat, in_2.dat, and in_3.dat.
+1. **Forward Modelling:** For forward modeling using in_1.dat, in_2.dat, and in_3.dat.
 2. **Parameter estimation:**  _yet to be implemented_
 
 ## Forward Modelling

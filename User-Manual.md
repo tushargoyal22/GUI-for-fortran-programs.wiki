@@ -18,6 +18,6 @@ It also provide 3 buttons:
 
 ![Screenshot from 2020-11-23 12-03-20](https://user-images.githubusercontent.com/45865775/99934553-516d9080-2d84-11eb-8bfc-3c1c7ce63646.png)
 
-1. **Save Button:** It will save the opened file.
+1. **Save Button:** It will save the parameters values which are currently displayed in the table corresponding to each parameter.
 2. **Run Button:** To run the executables of the Fortran program.
 3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time.

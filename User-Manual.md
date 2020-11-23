@@ -57,3 +57,4 @@ There are 3 buttons in the parameter estimation window.
 
 ![Optimisation Results](https://user-images.githubusercontent.com/45865775/99953455-4415cd80-2da7-11eb-9edc-047416a53880.png)
 
+This was the overview and working of the software. For any queries, you can email us at b18030@students.iitmandi.ac.in

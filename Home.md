@@ -9,4 +9,4 @@ Here you can see the associated documentation.
 - [Design](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Design)
 - [Queries](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Queries)
 - [Input Files Format](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats)
-
+- [User Manual](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/User-Manual)

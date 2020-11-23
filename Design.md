@@ -18,7 +18,7 @@ The program will run on Windows PC since the Fortran program executables are exp
 1. **Forward Modelling:** For forward modelling on in_1.dat, in_2.dat, and in_3.dat.
 2. **Parameter estimation:**  _yet to be implemented_
 
-## Forward modelling
+## Forward Modelling
 
 **What is Forward Modelling?**<br>
 
@@ -35,6 +35,12 @@ Such an example would be someone creating their own atmosphere of an exoplanet i
 **Ouput for Forward Modelling**
 
 The program will generate plot of time vs. data and display necessary insights. The displayed graph will have features such as custom scaling etc. for better user experience.
+
+## Parameter Estimation
+
+**What is Parameter Estimation?**<be>
+
+Parameter estimation in the field of atmospheric sciences refers to the determination of the best values of certain parameters in a numerical model through data assimilation or other similar techniques. The practice therefore is intimately tied to addressing model deficiencies due to inaccurate parameters. The approach is sometimes also referred to as the inverse modeling problem, although, from the viewpoint of parameter estimation, the distinction is mostly semantic. In some publications, one also encounters the alternative term parameter identification.
 
 ### References
 1. [Sample documentation by Timothy A. Gonsalves](https://students.iitmandi.ac.in/moodle/mod/folder/view.php?id=26353)

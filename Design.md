@@ -1,5 +1,18 @@
-# Design Document
-This document gives the design of the software.
+## GUI-For-Fortran-Programs Design Document
+**Verison <2.0>**
+
+**Lap Group No. 13**
+
+**23 November,2020**
+
+## Revision History
+| Date  | Version | Description |
+|--------|--------|--------|
+|09/11/2020| 1.0 | Release 1 |
+|24/11/2020| 2.0 | Release 2 |
+
+## Introduction
+"GUI-for-fortran-programs" software allows users to modify parameters values and run Fortran programs with an ease of a click. Here you can generate plots and take important insights from the data. The graphs are fully scalable and you can easily edit the parameters stored in the dat file with the GUI. 
 
 ## Environment
 The implementation will be in Python 3, with Tkinter for the GUI.
@@ -15,7 +28,7 @@ The implementation will be in Python 3, with Tkinter for the GUI.
 The program will run on Windows PC since the Fortran program executables are expected to be of .exe format.
 
 ## Design
-1. **Forward Modelling:** For forward modeling using in_1.dat, in_2.dat, and in_3.dat.
+1. **Forward Modelling:** For forward modelling on in_1.dat, in_2.dat, and in_3.dat.
 2. **Parameter estimation:**  _yet to be implemented_
 
 ## Forward Modelling

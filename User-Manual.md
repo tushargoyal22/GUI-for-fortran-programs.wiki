@@ -1,0 +1,1 @@
+"GUI-for-fortran-programs" software allows user to modify dat files and and run fortran programs with an ease of a click. Here you can generate plots and take important insights from the data. The graphs are fully scalable and you can edit the edit the dat file with the inbuilt text editor too. This manual will help you get familier with the software.

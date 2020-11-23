@@ -28,10 +28,9 @@ Such an example would be someone creating their own atmosphere of an exoplanet i
 
 **GUI buttons and their functions**
 
-1. **Open Dat File Button:** It will open the file dialog to open the file in the GUI for editing.
-2. **Save File Button:** It will save the opened file.
-3. **Run Button:** To run the executables of the Fortran program.
-4. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time.
+1. **Save Button:** It will save the opened file.
+2. **Run Button:** To run the executables of the Fortran program.
+3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time.
 
 **Ouput for Forward Modelling**
 

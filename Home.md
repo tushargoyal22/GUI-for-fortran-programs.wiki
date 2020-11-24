@@ -6,6 +6,6 @@ Here you can see the associated documentation.
 
 - [Requirements](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Requirements)
 - [Installation Guide](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Installation-Guide)
-- [Design Document](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Design)
+- [Design Document](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Design-Document)
 - [Input Files Format](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats)
 - [User Manual](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/User-Manual)

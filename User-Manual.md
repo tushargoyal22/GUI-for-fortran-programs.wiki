@@ -3,6 +3,7 @@
 
 ## Initial Window:
 
+![Initial Window](https://user-images.githubusercontent.com/43175862/100077222-1ba1d800-2e68-11eb-880b-65d6d6812921.png)
 
 Provides 2 options:
 1. **Forward Modelling**- To get insights and references from the data, the user can select this mode.

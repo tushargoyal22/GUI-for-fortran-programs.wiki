@@ -66,4 +66,6 @@ There are 3 buttons in the parameter estimation window.
 
 ![Optimisation Results](https://user-images.githubusercontent.com/45865775/100076401-2c058300-2e67-11eb-9134-a1f6347cb82f.jpeg)
 
+**NOTE:** Only the parameters that were estimated in the guess window will be displayed in the optimization results table.
+
 This was the overview and working of the software. For any queries, you can email us at b18030@students.iitmandi.ac.in

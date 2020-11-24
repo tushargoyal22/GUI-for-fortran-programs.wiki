@@ -63,6 +63,6 @@ There are 3 buttons in the parameter estimation window.
 
 3. **Optimisation Results Button:** This button displays the values of parameters qf1, qfs, alphaim, alphais and alpha. It displays values with their 95% percent confidence limits. 
 
-![Optimisation Results](https://user-images.githubusercontent.com/45865775/99953455-4415cd80-2da7-11eb-9edc-047416a53880.png)
+![Optimisation Results](https://user-images.githubusercontent.com/45865775/100076401-2c058300-2e67-11eb-9134-a1f6347cb82f.jpeg)
 
 This was the overview and working of the software. For any queries, you can email us at b18030@students.iitmandi.ac.in

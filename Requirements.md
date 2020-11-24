@@ -14,8 +14,14 @@ User wanted a software which can change the parameter values stored in the data 
 * Forward modelling
 * Parameter estimation
 
+
+## Working of the software:
+The user requires input dat files and after computation, it will generate output files, plot and will estimate parameters. 
+![Working of the software](https://user-images.githubusercontent.com/45865775/100049567-a4574e80-2e3d-11eb-8d03-ba70b2837e86.jpeg)
+
 ## Requirements for the software 
-To plot concentration vs time graph for different distances with the option to display one at a time to all at a time.
+
+Both forward modeling and parameter estimation requires the following files: 
 
 1. in_1.dat file
 2. in_2.dat file

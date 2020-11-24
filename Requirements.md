@@ -1,8 +1,20 @@
+## Introduction
+"GUI-for-fortran-programs" software allows users to modify parameters values and run Fortran programs with an ease of a click. Here you can generate plots and take important insights from the data. The graphs are fully scalable and you can easily edit the parameters stored in the dat file with the GUI. 
+
+## Purpose
+The purpose of this software is to provide a graphical user interface to visualize and get the necessary insights from the chemical solutions data. The users just have to select the mode for forward modelling and parameter estimation from the GUI and they can easily get their desired work done.
+
+## Intended Audience
+The intended audience for this software is the students and faculty members who work on collecting time-series data and need to visualize it.
+
+## User Needs
+User wanted a software which can change the parameter values stored in the data files with GUI and can generate plot fro the time series data. User also wanted to get the parameter values from the given data.
+
 ## This software provides GUI interface for two operations:
 * Forward modelling
 * Parameter estimation
 
-### Forward modelling
+## Requirements for the software 
 To plot concentration vs time graph for different distances with the option to display one at a time to all at a time.
 
 1. in_1.dat file

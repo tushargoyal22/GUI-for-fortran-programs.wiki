@@ -10,7 +10,7 @@ The intended audience for this software is the students and faculty members who 
 ## User Needs
 User wanted a software which can change the parameter values stored in the data files with GUI and can generate plot fro the time series data. User also wanted to get the parameter values from the given data.
 
-## This software provides GUI interface for two operations:
+### This software provides GUI interface for two operations:
 * Forward modelling
 * Parameter estimation
 
@@ -18,6 +18,8 @@ User wanted a software which can change the parameter values stored in the data 
 ## Working of the software:
 The user requires input dat files and after computation, it will generate output files, plot and will estimate parameters. 
 ![Working of the software](https://user-images.githubusercontent.com/45865775/100049567-a4574e80-2e3d-11eb-8d03-ba70b2837e86.jpeg)
+
+The detailed step by step working can be found on [working pdf](https://github.com/tushargoyal22/GUI-for-fortran-programs/blob/main/Steps%20for%20GUI.pdf).
 
 ## Requirements for the software 
 

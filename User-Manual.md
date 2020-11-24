@@ -1,11 +1,12 @@
 ## GUI-for-fortran-programs
-"GUI-for-fortran-programs" software allows users to modify parameters values and run Fortran programs with an ease of a click. Here you can generate plots and take important insights from the data. The graphs are fully scalable and you can easily edit the parameters stored in the dat file with the GUI. This manual will help you get familier with the software.
+"GUI-for-Fortran-programs" software allows users to modify parameter values and run Fortran programs with the ease of a click. Here you can generate plots and take important insights from the data. The graphs are fully scalable and you can easily edit the parameters stored in the dat file with the GUI. This manual will help you get familiar with the software.
 
 ## Initial Window:
 
+
 Provides 2 options:
-1. **Forward Modelling**- To get insights and references from the data, user can select this mode.
-2. **Parameter Estimation**- To estimate parameters from given data, user can go with this mode.
+1. **Forward Modelling**- To get insights and references from the data, the user can select this mode.
+2. **Parameter Estimation**- To estimate parameters from given data, the user can go with this mode.
 
 ## Forward Modelling:
 
@@ -15,13 +16,13 @@ The window provides a list of all the parameters to be used for forwarding model
 
 ![Parameters](https://user-images.githubusercontent.com/45865775/99934492-22571f00-2d84-11eb-8d75-40b23dc7f97e.png)
 
-It also provide 3 buttons:
+It also provides 3 buttons:
 
 ![Buttons](https://user-images.githubusercontent.com/45865775/99934553-516d9080-2d84-11eb-8bfc-3c1c7ce63646.png)
 
-1. **Save Button:** It will save the parameters values which are currently displayed in the table corresponding to each parameter.
+1. **Save Button:** It will save the parameter values which are currently displayed in the table corresponding to each parameter.
 2. **Run Button:** To run the executables of the Fortran program.
-3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have choice to view graph for experimental data, simulated data and combined data, 
+3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
 
 ![Sample Graph](https://user-images.githubusercontent.com/45865775/99954310-8ab7f780-2da8-11eb-89be-8382388bdec5.png)
 
@@ -37,8 +38,8 @@ At the bottom of the screen there are 3 buttons:
 
 ![Screenshot from 2020-11-23 16-02-24](https://user-images.githubusercontent.com/45865775/99952244-568f0780-2da5-11eb-90d2-361173ec08be.png)
 
-1. **Save Button:** It will save the parameters values which are currently displayed in the table corresponding to each parameter.
-2. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have choice to view graph for experimental data, simulated data and combined data, 
+1. **Save Button:** It will save the parameter values which are currently displayed in the table corresponding to each parameter.
+2. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
 
 ![Sample Graph](https://user-images.githubusercontent.com/45865775/99954582-01ed8b80-2da9-11eb-8324-c19c772a0573.png)
 
@@ -57,7 +58,7 @@ There are 3 buttons in the parameter estimation window.
 
 ![Guess Window](https://user-images.githubusercontent.com/45865775/99952913-6e1ac000-2da6-11eb-91e4-9a2bb28be3e5.png)
 
-2. **K-L Information Statistics Button:** This button displays the values of parameters AIC, AICC, BIC and KIC.
+2. **K-L Information Statistics Button:** This button displays the values of parameters AIC, AICC, BIC, and KIC.
 
 ![K-L Information Statistics:](https://user-images.githubusercontent.com/45865775/99953054-a9b58a00-2da6-11eb-861a-4e7d2be5de9a.png)
 

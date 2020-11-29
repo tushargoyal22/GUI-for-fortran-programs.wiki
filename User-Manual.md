@@ -54,31 +54,17 @@ It also provides an estimate parameter button. Functions of each button are defi
 
 1. **Equilibrium service transport model button:** 
 
-![Screenshot from 2020-11-29 21-05-27](https://user-images.githubusercontent.com/45865775/100546300-a464ad80-3286-11eb-818c-a1ec25a9bd0b.png)
-
 2. **Dual Porosity Single Permeability model button:** 
-
-![Screenshot from 2020-11-29 21-05-57](https://user-images.githubusercontent.com/45865775/100546311-b5152380-3286-11eb-8ebe-f09c00884b88.png)
 
 3. **Dual Porosity Single Permeability two-site model button:** 
 
-![Screenshot from 2020-11-29 21-06-24](https://user-images.githubusercontent.com/45865775/100546323-c5c59980-3286-11eb-9e7b-6dc22d563f34.png)
-
 4. **Single Porosity Dual Permeability two-site model button:** 
 
-![Screenshot from 2020-11-29 21-06-51](https://user-images.githubusercontent.com/45865775/100546328-d413b580-3286-11eb-998a-6acc45e77068.png)
-
 5. **Triple Porosity Dual Permeability three-site model button:** 
-
-![Screenshot from 2020-11-29 21-07-32](https://user-images.githubusercontent.com/45865775/100546343-eee62a00-3286-11eb-8949-ca9de90bccd1.png)
 
 **Note:** The buttons in 1-5 will save the parameter values which are currently displayed in the table corresponding to each parameter.
 
 6. **Parameter Estimation Button:** This button will open a new window with 3 options Guess Window, K-L Information Statistics and Optimisation Results and plot button.
-
-### Parameter Estimation Window:
-
-![Screenshot from 2020-11-29 21-17-20](https://user-images.githubusercontent.com/45865775/100546617-5781d680-3288-11eb-81ce-ab8a80e3cdcf.png)
 
 There are 4 buttons in the parameter estimation window.
 

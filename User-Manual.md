@@ -11,47 +11,76 @@ Provides 2 options:
 
 ## Forward Modelling:
 
-![Forwarding Modelling Screen](https://user-images.githubusercontent.com/45865775/99934456-0784aa80-2d84-11eb-82d1-a33102afd2a7.png)
+![Forwarding Modelling Screen](https://user-images.githubusercontent.com/45865775/100545537-5352ba80-3282-11eb-81bd-2bc21a9f6bd5.png)
 
-The window provides a list of all the parameters to be used for forwarding modelling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
+The window provides a list of different buttons which will open window for the corresponding model parameters to be used for forwarding modelling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
+It also provides plot and run buttons. Functions of each button are defined below-
 
-![Parameters](https://user-images.githubusercontent.com/45865775/99934492-22571f00-2d84-11eb-8d75-40b23dc7f97e.png)
+1. **Equilibrium service transport model button:** 
 
-It also provides 3 buttons:
+![Screenshot from 2020-11-29 21-05-27](https://user-images.githubusercontent.com/45865775/100546300-a464ad80-3286-11eb-818c-a1ec25a9bd0b.png)
 
-![Buttons](https://user-images.githubusercontent.com/45865775/99934553-516d9080-2d84-11eb-8bfc-3c1c7ce63646.png)
+2. **Dual Porosity Single Permeability model button:** 
 
-1. **Save Button:** It will save the parameter values which are currently displayed in the table corresponding to each parameter.
-2. **Run Button:** To run the executables of the Fortran program.
-3. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
+![Screenshot from 2020-11-29 21-05-57](https://user-images.githubusercontent.com/45865775/100546311-b5152380-3286-11eb-8ebe-f09c00884b88.png)
+
+3. **Dual Porosity Single Permeability two-site model button:** 
+
+![Screenshot from 2020-11-29 21-06-24](https://user-images.githubusercontent.com/45865775/100546323-c5c59980-3286-11eb-9e7b-6dc22d563f34.png)
+
+4. **Single Porosity Dual Permeability two-site model button:** 
+
+![Screenshot from 2020-11-29 21-06-51](https://user-images.githubusercontent.com/45865775/100546328-d413b580-3286-11eb-998a-6acc45e77068.png)
+
+5. **Triple Porosity Dual Permeability three-site model button:** 
+
+![Screenshot from 2020-11-29 21-07-32](https://user-images.githubusercontent.com/45865775/100546343-eee62a00-3286-11eb-8949-ca9de90bccd1.png)
+
+**Note:** The buttons in 1-5 will save the parameter values which are currently displayed in the table corresponding to each parameter.
+
+6. **Run Button:** To run the executables of the Fortran program.
+
+7. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
 
 ![Sample Graph](https://user-images.githubusercontent.com/45865775/99954310-8ab7f780-2da8-11eb-89be-8382388bdec5.png)
 
 ## Parameter Estimation:
 
-![Parameter Estimation](https://user-images.githubusercontent.com/45865775/99951931-d9fc2900-2da4-11eb-9ece-1f8bacb50303.png)
-
-The window provides a list of all the parameters to be used for forwarding modelling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
-
-![Parameters](https://user-images.githubusercontent.com/45865775/99952057-116ad580-2da5-11eb-83c2-ebe84de5e260.png)
-
-At the bottom of the screen there are 3 buttons:
-
-![Screenshot from 2020-11-23 16-02-24](https://user-images.githubusercontent.com/45865775/99952244-568f0780-2da5-11eb-90d2-361173ec08be.png)
-
-1. **Save Button:** It will save the parameter values which are currently displayed in the table corresponding to each parameter.
-2. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
-
-![Sample Graph](https://user-images.githubusercontent.com/45865775/99954582-01ed8b80-2da9-11eb-8324-c19c772a0573.png)
+![Screenshot from 2020-11-29 21-10-10](https://user-images.githubusercontent.com/45865775/100546497-a844ff80-3287-11eb-92eb-8a602e47fbc4.png)
 
 
-3. **Parameter Estimation Button:** This button will open a new window with 3 options Guess Window, K-L Information Statistics and Optimisation Results.
+The window provides a list of different buttons which will open a window for the corresponding model parameters to be used for forwarding modeling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
+It also provides an estimate parameter button. Functions of each button are defined below-
+
+1. **Equilibrium service transport model button:** 
+
+![Screenshot from 2020-11-29 21-05-27](https://user-images.githubusercontent.com/45865775/100546300-a464ad80-3286-11eb-818c-a1ec25a9bd0b.png)
+
+2. **Dual Porosity Single Permeability model button:** 
+
+![Screenshot from 2020-11-29 21-05-57](https://user-images.githubusercontent.com/45865775/100546311-b5152380-3286-11eb-8ebe-f09c00884b88.png)
+
+3. **Dual Porosity Single Permeability two-site model button:** 
+
+![Screenshot from 2020-11-29 21-06-24](https://user-images.githubusercontent.com/45865775/100546323-c5c59980-3286-11eb-9e7b-6dc22d563f34.png)
+
+4. **Single Porosity Dual Permeability two-site model button:** 
+
+![Screenshot from 2020-11-29 21-06-51](https://user-images.githubusercontent.com/45865775/100546328-d413b580-3286-11eb-998a-6acc45e77068.png)
+
+5. **Triple Porosity Dual Permeability three-site model button:** 
+
+![Screenshot from 2020-11-29 21-07-32](https://user-images.githubusercontent.com/45865775/100546343-eee62a00-3286-11eb-8949-ca9de90bccd1.png)
+
+**Note:** The buttons in 1-5 will save the parameter values which are currently displayed in the table corresponding to each parameter.
+
+6. **Parameter Estimation Button:** This button will open a new window with 3 options Guess Window, K-L Information Statistics and Optimisation Results and plot button.
 
 ### Parameter Estimation Window:
 
-![Parameter Estimation Window](https://user-images.githubusercontent.com/45865775/99952486-c1404300-2da5-11eb-835f-a7a4819ae451.png)
+![Screenshot from 2020-11-29 21-17-20](https://user-images.githubusercontent.com/45865775/100546617-5781d680-3288-11eb-81ce-ab8a80e3cdcf.png)
 
-There are 3 buttons in the parameter estimation window.
+There are 4 buttons in the parameter estimation window.
 
 1. **Guess Window Button:** Here the user can make guess about the parameters and save them for later use. 
 
@@ -68,5 +97,9 @@ There are 3 buttons in the parameter estimation window.
 ![Optimisation Results](https://user-images.githubusercontent.com/45865775/100076401-2c058300-2e67-11eb-9134-a1f6347cb82f.jpeg)
 
 **NOTE:** Only the parameters that were estimated in the guess window will be displayed in the optimization results table.
+
+4. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data,
+
+![Screenshot from 2020-11-29 21-14-53](https://user-images.githubusercontent.com/45865775/100546552-fd811100-3287-11eb-959a-db8f1bf18aec.png)
 
 This was the overview and working of the software. For any queries, you can email us at b18030@students.iitmandi.ac.in

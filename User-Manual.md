@@ -18,7 +18,7 @@ It also provides plot and run buttons. Functions of each button are defined belo
 
 1. **Equilibrium service transport model button:** 
 
-![Screenshot from 2020-11-29 21-05-27](https://user-images.githubusercontent.com/45865775/100546300-a464ad80-3286-11eb-818c-a1ec25a9bd0b.png)
+![Eq](https://user-images.githubusercontent.com/43175862/100547158-35d61e80-328b-11eb-8524-c0cdfb43d487.png)
 
 2. **Dual Porosity Single Permeability model button:** 
 
@@ -26,7 +26,7 @@ It also provides plot and run buttons. Functions of each button are defined belo
 
 3. **Dual Porosity Single Permeability two-site model button:** 
 
-![Screenshot from 2020-11-29 21-06-24](https://user-images.githubusercontent.com/45865775/100546323-c5c59980-3286-11eb-9e7b-6dc22d563f34.png)
+![picture](https://user-images.githubusercontent.com/43175862/100547026-9fa1f880-328a-11eb-93ff-583ae152677f.png)
 
 4. **Single Porosity Dual Permeability two-site model button:** 
 

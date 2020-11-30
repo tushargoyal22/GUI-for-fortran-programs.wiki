@@ -31,6 +31,10 @@ The program will generate a plot of time vs. data and display necessary insights
 
 The program will estimate the parameter values and will generate the graph as in forward modelling from the given data.
 
+### Flow Diagram of the software
+![Untitled Diagram (4)](https://user-images.githubusercontent.com/45865775/100570002-a87be400-32f5-11eb-8326-4b0ddaeae514.jpg)
+
+
 ### Assumptions and Dependencies
 
 It is assumed the given data files will be in prescribed format and the format will be as per the [Input File Formats Document](https://github.com/tushargoyal22/GUI-for-fortran-programs/wiki/Input-File-Formats)

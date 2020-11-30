@@ -11,10 +11,10 @@ Provides 2 options:
 
 ## Forward Modelling:
 
-![Forwarding Modelling Screen](https://user-images.githubusercontent.com/45865775/100545537-5352ba80-3282-11eb-81bd-2bc21a9f6bd5.png)
+![Forwarding Modelling Screen](https://user-images.githubusercontent.com/45865775/100570560-0a891900-32f7-11eb-8121-b91d24e4b804.png)
 
-The window provides a list of different buttons which will open window for the corresponding model parameters to be used for forwarding modelling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
-It also provides plot and run buttons. Functions of each button are defined below-
+The window provides a list of different buttons which will open a window for the corresponding model parameters to be used for forwarding modeling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
+It also provides upload experimental data, plot, and run buttons. Functions of each button are defined below-
 
 1. **Equilibrium service transport model button:** 
 
@@ -38,19 +38,22 @@ It also provides plot and run buttons. Functions of each button are defined belo
 
 **Note:** The buttons in 1-5 will save the parameter values which are currently displayed in the table corresponding to each parameter.
 
-6. **Run Button:** To run the executables of the Fortran program.
+5. **Upload Experimental Data Button:** This button will window to select files for uploading experimental data, 
 
-7. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
+![Screenshot from 2020-11-30 10-33-10](https://user-images.githubusercontent.com/45865775/100570756-808d8000-32f7-11eb-8145-3da10a90c4cd.png)
+
+6. **Plot Button:** This button will plot the concentration vs time graph for different distances with the option to display one at a time to all at a time. The user will also have the choice to view the graph for experimental data, simulated data, and combined data, 
 
 ![Sample Graph](https://user-images.githubusercontent.com/45865775/99954310-8ab7f780-2da8-11eb-89be-8382388bdec5.png)
 
+8. **Run Button:** To run the executables of the Fortran program.
+
 ## Parameter Estimation:
 
-![Screenshot from 2020-11-29 21-10-10](https://user-images.githubusercontent.com/45865775/100546497-a844ff80-3287-11eb-92eb-8a602e47fbc4.png)
-
+![Screenshot from 2020-11-30 10-32-59](https://user-images.githubusercontent.com/45865775/100570853-ba5e8680-32f7-11eb-8621-34c228766474.png)
 
 The window provides a list of different buttons which will open a window for the corresponding model parameters to be used for forwarding modeling, the user can modify the value of a given parameter by changing the value in the corresponding input field.
-It also provides an estimate parameter button. Functions of each button are defined below-
+It also provides upload experimental data and estimate parameter button. Functions of each button are defined below-
 
 1. **Equilibrium service transport model button:** 
 
@@ -64,7 +67,11 @@ It also provides an estimate parameter button. Functions of each button are defi
 
 **Note:** The buttons in 1-5 will save the parameter values which are currently displayed in the table corresponding to each parameter.
 
-6. **Parameter Estimation Button:** This button will open a new window with 3 options Guess Window, K-L Information Statistics and Optimisation Results and plot button.
+6. **Upload Experimental Data Button:** This button will window to select files for uploading experimental data, 
+
+![Screenshot from 2020-11-30 10-33-10](https://user-images.githubusercontent.com/45865775/100570756-808d8000-32f7-11eb-8145-3da10a90c4cd.png)
+
+7. **Parameter Estimation Button:** This button will open a new window with 3 options Guess Window, K-L Information Statistics and Optimisation Results and plot button.
 
 There are 4 buttons in the parameter estimation window.
 
